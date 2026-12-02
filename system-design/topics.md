@@ -1,0 +1,7 @@
+- caching
+- database sharding
+- distributed systems
+- load balancing
+- rate limiting
+- replication
+- scalability
