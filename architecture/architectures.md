@@ -1,9 +1,9 @@
-- Clean Architecture
-- CQRS
-- Event Driven Architecture
-- Event Sourcing
-- Hexagonal architecture
-- Layered architecture
-- Microservices
-- Modular Monolith
-- Onion architecture
+- clean architecture
+- cqrs
+- event driven architecture
+- event sourcing
+- hexagonal architecture
+- layered architecture
+- microservices
+- modular monolith
+- onion architecture
