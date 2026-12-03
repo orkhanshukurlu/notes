@@ -1,27 +1,27 @@
-- adjective and adverb
-- advanced modal verbs
-- advanced relative clauses
-- articles
-- causative form
-- comparatives and superlatives
-- conditionals
-- conjunctions and linking words
-- determiners and pronouns
-- fixed expressions
-- gerunds and infinitives
-- indirect questions
-- inversion
-- mixed conditionals
-- modal verbs
-- quantifiers
-- question forms
-- question tags
-- participle clauses
-- passive voice
-- phrasal verbs
-- prepositions
-- relative clauses
-- relative pronouns
-- reported speech
-- tenses
-- wish and if only
+- adjective and adverb (A1–B2)
+- advanced modal verbs (B2–C1)
+- advanced relative clauses (B2–C1)
+- articles (A1–B2)
+- causative form (B1–B2)
+- comparatives and superlatives (A1–B1)
+- conditionals (A2–B2)
+- conjunctions and linking words (A1–C1)
+- determiners and pronouns (A1–B2)
+- fixed expressions (A2–C2)
+- gerunds and infinitives (A2–B2)
+- indirect questions (A2–B1)
+- inversion (B2–C1)
+- mixed conditionals (B2–C1)
+- modal verbs (A1–B2)
+- quantifiers (A1–B2)
+- question forms (A1–B1)
+- question tags (A2–B1)
+- participle clauses (B2–C1)
+- passive voice (A2–B2)
+- phrasal verbs (A2–C1)
+- prepositions (A1–C1)
+- relative clauses (B1–B2)
+- relative pronouns (A2–B1)
+- reported speech (B1–B2)
+- tenses (A1–B2)
+- wish and if only (B1–B2)
