@@ -1,0 +1,16 @@
+- API Rate Limiter
+- CDN
+- Chat Application (WhatsApp/Slack)
+- Distributed Cache (Redis)
+- Distributed ID Generator
+- Distributed Job Scheduler
+- Distributed Notification System
+- E-commerce Checkout
+- File Storage (Dropbox/Google Drive)
+- Google Docs (Collaborative Editing)
+- Payment System (Stripe/Razorpay)
+- Ride-Hailing App (Uber)
+- Search Autocomplete
+- Social Media Feed
+- URL Shortener
+- Video Streaming Platform

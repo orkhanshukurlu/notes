@@ -1,7 +1,46 @@
-- caching
-- database sharding
-- distributed systems
-- load balancing
-- rate limiting
-- replication
-- scalability
+- API Gateway
+- Architectural Patterns
+- Asynchronous Processing
+- Availability
+- Availability Patterns
+- Backend for Frontend (BFF)
+- Caching
+- CAP Theorem
+- Choosing the Right Database
+- Circuit Breakers
+- Communication
+- Consistency
+- Consistency Patterns
+- Consistent Hashing
+- Database Isolation Levels
+- Database Scaling
+- Database Sharding
+- Design Patterns
+- Distributed Systems
+- Event-Driven Architecture
+- GraphQL
+- GRPC
+- Kafka
+- Latency
+- Load Balancing
+- Long Polling
+- Message Queues
+- Microservices Architecture
+- Monolithic Architecture
+- Networking
+- Non-Relational Databases
+- PACELC Theorem
+- Partitioning
+- Performance
+- RabbitMQ
+- Rate Limiting
+- Relational Databases
+- Replication
+- Resiliency
+- Resiliency Patterns
+- REST
+- Scalability
+- Server-Sent Events (SSE)
+- Storage Systems
+- Throughput
+- WebSockets
