@@ -74,6 +74,7 @@
 - hilarious - That joke was hilarious (O zarafat çox gülməli idi)
 - hood - We need to know what's under the hood (Arxa planda nə olduğunu bilməliyik)
 - house - This package houses helper functions (Bu package köməkçi funksiyaları ehtiva edir)
+- idle - The server is idle (Server boşdayanma vəziyyətindədir)
 - implicitly - Go converts the type implicitly (Go tipi dolayı yolla çevirir)
 - incoming - The server handles incoming requests (Server gələn request-ləri idarə edir)
 - indeed - This is indeed a useful feature (Bu, həqiqətən faydalı xüsusiyyətdir)
