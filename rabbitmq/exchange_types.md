@@ -1,4 +1,0 @@
-- direct
-- fanout
-- headers
-- topic
