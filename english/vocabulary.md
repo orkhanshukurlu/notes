@@ -75,6 +75,7 @@
 - hands-on - This course offers hands-on experience (Bu kurs praktiki təcrübə qazandırır)
 - handy - This command is really handy (Bu əmr həqiqətən çox faydalıdır)
 - hilarious - That joke was hilarious (O zarafat çox gülməli idi)
+- hit - We hit our target (Hədəfimizə çatdıq)
 - hood - We need to know what's under the hood (Arxa planda nə olduğunu bilməliyik)
 - house - This package houses helper functions (Bu package köməkçi funksiyaları ehtiva edir)
 - idle - The server is idle (Server boşdayanma vəziyyətindədir)
